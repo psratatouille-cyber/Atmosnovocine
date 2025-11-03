@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cine Atmos – Filmes e Séries</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: #0f0f0f;
+    color: #fff;
+    line-height: 1.5;
+  }
+
+  header {
+    text-align: center;
+    padding: 50px 20px 30px;
+    background: linear-gradient(135deg, #1a1a1a, #111);
+  }
+  header h1 {
+    font-size: 2.5em;
+    font-weight: 800;
+    color: #00ff85; 
+  }
+  header p {
+    margin-top: 10px;
+    font-size: 1.1em;
+    color: #aaa;
+  }
+
+  .highlight {
+    color: #00ff85;
+    font-weight: 600;
+  }
+
+  .benefits {
+    padding: 30px 20px;
+    text-align: center;
+  }
+  .benefits h2 {
+    font-size: 2em;
+    margin-bottom: 15px;
+    color: #00ff85;
+  }
+  .benefits p {
+    max-width: 650px;
+    margin: 12px auto;
+    color: #ccc;
+    font-size: 1.1em;
+  }
+
+  .cta {
+    text-align: center;
+    margin: 15px 0 40px;
+    position: relative;
+  }
+
+  /* Botão totalmente plano com contorno preto */
+  .cta a {
+    background: #00ff85;
+    color: #111;
+    padding: 14px 40px;
+    border-radius: 12px;
+    border: 2px solid #000; /* contorno preto */
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.2em;
+    display: inline-block;
+
+    /* Remove brilho, sombra e efeitos do navegador */
+    box-shadow: none !important;
+    outline: none !important;
+    transition: none !important;
+    transform: none !important;
+
+    /* Remove brilho em dispositivos móveis */
+    -webkit-tap-highlight-color: transparent;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    -webkit-appearance: none;
+  }
+
+  .cta a:hover,
+  .cta a:focus,
+  .cta a:active,
+  .cta a:visited {
+    background: #00e573; /* leve mudança de cor no hover */
+    box-shadow: none !important;
+    outline: none !important;
+    transform: none !important;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* Seta animada acima do botão */
+  .cta::before {
+    content: "⬇️";
+    display: block;
+    font-size: 2em;
+    margin-bottom: 8px;
+    color: #00ff85;
+    animation: bounce 1.5s infinite;
+  }
+
+  @keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+  }
+
+  footer {
+    background: #111;
+    text-align: center;
+    padding: 20px 10px;
+    font-size: 0.9em;
+    color: #777;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Cine Atmos</h1>
+  <p>Conteúdos atualizados e acesso simplificado em todos os dispositivos</p>
+  <p class="highlight">Acesse no Celular, TV, PC ou iPhone</p>
+</header>
+
+<section class="benefits">
+  <h2>Filmes, Séries e Canais ao vivo</h2>
+  <p>Mais de <span class="highlight">22.000 filmes</span>, <span class="highlight">5.000 séries</span> e <span class="highlight">2.000 canais ao vivo</span>, sempre atualizados.</p>
+  <p>Suporte rápido e confiável para qualquer dúvida.</p>
+  <p>Experiência prática, segura e acessível em todos os dispositivos.</p>
+</section>
+
+<div class="cta">
+  <a id="whatsappBtn" href="#" target="_blank">
+    Falar comigo!
+  </a>
+</div>
+
+<footer>
+  © 2025 Cine Atmos | Todos os direitos reservados
+</footer>
+
+<script>
+  const mensagem = "Olá, vim pelo tiktok, tenho interesse em seu app de filmes, séries e canais ao vivo!";
+  const numero = "5582987692354";
+  const btn = document.getElementById("whatsappBtn");
+  btn.href = `https://wa.me/${numero}?text=${encodeURIComponent(mensagem)}`;
+</script>
+
+</body>
+</html>
